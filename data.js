@@ -1,6 +1,6 @@
 /* Store data: categories, colors, shipping fees and the product list */
 
-var CATS = ["Crochet Plushies","Keychains","Pipe-Cleaner Flowers","Handmade Gifts"];
+var CATS = ["Crochet Plushies","Keychains","Pipe-Cleaner Flowers"];
 var HEX = {"Lavender":"#c9b3e6","Pink":"#f2b8c6","Baby blue":"#b9d6ec","Purple":"#8e5cc0","Blue":"#8fb8e8","Brown":"#6b4a35","Yellow":"#f3d66b","Green":"#9bb35a"};
 var SHIP = {"Cairo":60,"Giza":60,"Alexandria":80,"Other governorates":100};
 var P = [
@@ -16,5 +16,4 @@ var P = [
  {id:"lily",n:"Pink Lily Bouquet",c:2,p:150,img:"pipecleaner-bouquet-pink-lily",d:"A pink lily with tulips and soft greenery in blush wrapping.",mat:"Pipe cleaners, wrapping paper, ribbon.",h:"About 35 cm."},
  {id:"lotus",n:"Lotus Garden Lamp",c:2,p:500,mo:1,img:"pipecleaner-lamp-lotus-garden",d:"A glowing lotus hanging from a vine arch over a little flower garden.",mat:"Pipe cleaners, fairy lights.",h:"About 30 cm."},
  {id:"golden",n:"Golden Lily Lamp",c:2,p:350,mo:1,img:"pipecleaner-lamp-golden-lily",d:"A glowing golden lily with purple details, a little flower garden and a butterfly at its base.",mat:"Pipe cleaners, fairy lights.",h:"About 30 cm."},
- {id:"gift",n:"Custom Name Gift Set",c:3,p:350,b:"Best Seller",mo:1,img:"butterfly-charm-backpack",d:"A gift set made around a name or a color you choose. Tell us your idea on the Custom Orders page.",mat:"Cotton yarn, ribbon.",h:"Varies by design."}
 ];
