@@ -1,7 +1,7 @@
 /* Home, Shop and Product pages (filter, search, colors, sizes, reviews) */
 
 V.home = function(){
-  var cs=[0,1,2,3].map(function(i){ var im=["bunny-pink-strawberry","keychain-cows-group","pipecleaner-bouquet-blue-pink","jellyfish-group"][i]; return '<div onclick="goCat('+i+')"><img src="img/'+im+'.jpg" alt="">'+CATS[i]+'</div>'; }).join("");
+  var cs=[0,1,2].map(function(i){ var im=["bunny-pink-strawberry","keychain-cows-group","pipecleaner-bouquet-blue-pink"][i]; return '<div onclick="goCat('+i+')"><img src="img/'+im+'.jpg" alt="">'+CATS[i]+'</div>'; }).join("");
   function sec(t,f){ var l=P.filter(f); return l.length?'<sec><div class="w"><div class="row"><h2>'+t+'</h2><a href="#shop">View all</a></div><div class="grid">'+l.map(card).join("")+'</div></div></sec>':''; }
   return '<div class="hero"><div style="opacity:.8">handmade in small batches</div><h1>Little Things, Made with Care</h1><p>Emy Studio makes plushies, keychains, pipe-cleaner bouquets and custom gifts, each stitched and shaped by hand for someone you love.</p><a class="btn wh" href="#shop">Shop Now</a><a class="btn ow" href="#custom">Custom Orders</a></div><sec><div class="w"><h2 style="text-align:center">Shop by Category</h2><div class="cats">'+cs+'</div></div></sec>'+sec("New Arrivals",function(p){return p.b=="New";})+sec("Best Sellers",function(p){return p.b=="Best Seller";})+sec("Offers",function(p){return p.b=="Offer";});
 };
