@@ -1,6 +1,6 @@
 /* Store data: categories, colors, shipping fees and the product list */
 
-var CATS = ["Crochet Plushies","Keychains","Pipe-Cleaner Flowers","Handmade Gifts"];
+var CATS = ["Crochet Plushies","Keychains","Pipe-Cleaner Flowers"];
 var HEX = {"Lavender":"#c9b3e6","Pink":"#f2b8c6","Baby blue":"#b9d6ec","Purple":"#8e5cc0","Blue":"#8fb8e8","Brown":"#6b4a35","Yellow":"#f3d66b","Green":"#9bb35a"};
 var SHIP = {"Cairo":60,"Giza":60,"Alexandria":80,"Other governorates":100};
 var P = [
